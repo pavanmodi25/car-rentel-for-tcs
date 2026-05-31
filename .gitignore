@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production builds
+client/dist/
+
+# Environment variables (contains database credentials and API keys)
+.env
+client/.env
+server/.env
+*.env
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
